@@ -1,0 +1,23 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  fast-tests:
+    # The project targets Windows, and its camera backends are Windows-specific.
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install the light dependencies
+        # Only what the fast tests touch: no torch, no ultralytics. The model
+        # tests are marked slow and need the 6 MB weights, so they stay local.
+        run: pip install opencv-python-headless numpy pytest
+      - name: Run the fast test suite
+        run: python -m pytest -q -m "not slow"
+      - name: Prove the pipeline runs headless
+        run: python -m src --synthetic --no-window --max-frames 60

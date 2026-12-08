@@ -1,0 +1,34 @@
+{
+  "model": {
+    "weights": "yolo26n.pt",
+    "confidence": 0.30,
+    "iou": 0.45,
+    "imgsz": 640,
+    "max_detections": 40,
+    "device": "auto"
+  },
+  "camera": {
+    "index": 0,
+    "backend": "auto",
+    "width": 1280,
+    "height": 720,
+    "fps": 30
+  },
+  "display": {
+    "window": "Real-Time Object Detector",
+    "fullscreen": false,
+    "mirror": true,
+    "box_thickness": 2,
+    "font_scale": 0.6,
+    "show_confidence": true,
+    "show_fps": true,
+    "show_stats": true,
+    "show_legend": true
+  },
+  "performance": {
+    "track": false,
+    "tracker": "bytetrack.yaml",
+    "ema_smoothing": 0.0,
+    "torch_threads": 10
+  }
+}

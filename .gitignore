@@ -1,0 +1,23 @@
+# Environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+
+# Model weights (downloaded on first run; never commit ~6 MB binaries)
+*.pt
+*.onnx
+*.engine
+
+# Generated artefacts
+output/
+outputs/
+reports/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
