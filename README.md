@@ -1,5 +1,7 @@
 # Real-Time Object Detector
 
+[![tests](https://github.com/Birendra-Nath-Nandi/real-time-object-detector/actions/workflows/tests.yml/badge.svg)](https://github.com/Birendra-Nath-Nandi/real-time-object-detector/actions/workflows/tests.yml)
+
 Live object detection from a webcam window: every object the model recognises gets a box in
 its class colour, and a solid chip with the class name and confidence. YOLO on PyTorch,
 OpenCV for capture and drawing, everything on your own machine. A GPU is used if present,
